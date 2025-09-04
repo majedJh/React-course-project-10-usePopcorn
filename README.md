@@ -2,9 +2,9 @@
 
 A project I did while following the tutorial of [Jonas Schmedtmann](https://www.udemy.com/user/jonasschmedtmann/)
 
-## functionality
+## App functionality
 
-This apps allows the user to search for a movie by it's name, raate it, and add it to the watched movies list. This list is saved to the local storage so it can be saved if the user leaves the website. Also the user is able to control the inputs using the keyboard; focusing the inputs by pressing the enter key and going back by pressing the escape key. Also the app provides the user with an error message for any type of error (no internet connection, movie not found, etc..) and with a loading message while the movies are being fetched.
+This apps allows the user to search for a movie by it's name,select it to see detailed information of this film (the page title on the browser changes to the title of the selected film), rate it, and add it to the watched movies list. This list is saved to the local storage so it can be saved if the user leaves the website. Also the user is able to control the inputs using the keyboard; focusing the inputs by pressing the enter key and going back by pressing the escape key. Also the app provides the user with an error message for any type of error (no internet connection, movie not found, etc..) and with a loading message while the movies are being fetched.
 
 ## How it is done
 
